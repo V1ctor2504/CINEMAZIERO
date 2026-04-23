@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineMaziero | Contato</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo">
+    <div class="logo">CINEMAZIERO</div> 
+    <nav class="menu">
+      <a href="index.html">Início</a>
+      <a href="contato.html" class="ativo">Contato</a>
+    </nav>
+  </header>
+
+  <main class="container-contato">
+    <section class="bloco-contato">
+      <h1>Fale com a gente</h1>
+      <p>Envie sua mensagem para nosso time.</p>
+
+      <form id="form-contato" class="formulario">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="voce@email.com" required />
+
+        <label for="mensagem">Mensagem</label>
+        <textarea
+          id="mensagem"
+          name="mensagem"
+          rows="5"
+          placeholder="Digite sua mensagem"
+          required
+        ></textarea>
+
+        <button type="submit" id="btn-enviar">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>CINEMAZIERO O MELHOR ESTA AQUI!</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
